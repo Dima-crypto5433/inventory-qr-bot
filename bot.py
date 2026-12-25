@@ -2,6 +2,7 @@
 import io
 import os
 import qrcode
+import database as db
 from dotenv import load_dotenv
 
 from aiogram import Bot, Dispatcher, F, types
